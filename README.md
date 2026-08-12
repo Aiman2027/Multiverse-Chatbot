@@ -1,22 +1,23 @@
-# 🌌 AI Multiverse
+# 🤖 Multiverse Chatbot
 
-AI Multiverse is an interactive AI chatbot built with **Streamlit** and powered by **Google Gemini 2.5 Flash**. It allows users to chat with different AI personalities, customize their responses using a **Character Intensity** slider, and enjoy seamless conversations with persistent chat history.
+Multiverse Chatbot is a **stateful AI chatbot** built with **Streamlit** and powered by **Google Gemini 2.5 Flash**. The application allows users to have continuous conversations with an AI while keeping the previous messages visible using Streamlit's **Session State**.
+
+This project was developed as part of the **MirAI School of Technology Virtual Summer Internship 2026 – AI Builder Track**.
 
 ---
 
 ## ✨ Features
 
-- 🎭 Chat with multiple AI personalities:
-  - An Expert Hacker
-  - An HR
-  - A Crazy Tech Fresher
-- 🎚️ Adjustable Character Intensity
-- 💬 Interactive chat interface using Streamlit Chat
-- 🧠 Persistent chat history with Session State
+- 💬 Interactive AI chat interface
+- 🧠 Persistent conversation history
+- 🔄 Maintains previous messages across Streamlit reruns
+- 🤖 Powered by Google Gemini 2.5 Flash
+- 💾 Uses `st.session_state` for chat memory
 - 🗑️ Clear Chat functionality
-- ⚡ Powered by Google Gemini 2.5 Flash
-- 🎨 Clean and responsive Streamlit interface
+- ⚡ Streamlit native `st.chat_input()`
+- 💭 Displays user and AI messages separately
 - 🔒 Secure API key management using `.env`
+- 🎨 Simple and user-friendly Streamlit interface
 
 ---
 
@@ -25,6 +26,7 @@ AI Multiverse is an interactive AI chatbot built with **Streamlit** and powered 
 - Python
 - Streamlit
 - Google Gemini API
+- Google GenAI SDK
 - python-dotenv
 
 ---
@@ -32,13 +34,14 @@ AI Multiverse is an interactive AI chatbot built with **Streamlit** and powered 
 ## 📂 Project Structure
 
 ```text
-AI-Multiverse/
+Multiverse-Chatbot/
 │
 ├── app.py
 ├── README.md
 ├── .gitignore
 └── .env
-```
+
+
 
 > **Note:** The `.env` file stores your API key and should never be uploaded to GitHub.
 
@@ -49,13 +52,13 @@ AI-Multiverse/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/Aiman2027/AI-Multiverse.git
+git clone https://github.com/Aiman2027/Multiverse-Chatbot.git
 ```
 
 ### Navigate to the Project Folder
 
 ```bash
-cd AI-Multiverse
+cd Multiverse-Chatbot
 ```
 
 ### Install Dependencies
